@@ -80,7 +80,4 @@ To triage `1,432,511` raw system events down to verified attacker activity in Sy
 * [`report/`](./report/) — Full Incident Response Report (`.pdf` / `.docx`)
 * [`iocs/`](./iocs/) — Machine-readable IOC list (`iocs.csv`) for SIEM/EDR ingestion
 * [`evidence/`](./evidence/) — Annotated Process Monitor screenshots validating SMB share staging, C2 staging, and ransomware file I/O
-```[cite: 5]
-
-*(Note: Before pushing, make sure you create the matching `report/`, `iocs/`, and `evidence/` folders in your repo—or adjust the links at the bottom of `README.md` to match the exact folder names you upload.)*
 
